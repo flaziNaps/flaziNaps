@@ -1,8 +1,5 @@
 <!-- Welcome animation — kept exactly as requested -->
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&size=42&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Hi+there,+I'm+flazi+%E2%9C%A8;Welcome+to+my+creative+space!;A+curious+developer+exploring+code." alt="Typing SVG" />
-</p>
 
 
 <p align="center">
