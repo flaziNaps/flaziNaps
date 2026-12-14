@@ -1,9 +1,7 @@
 <!-- Welcome animation — kept exactly as requested -->
 
-
-
 <p align="center">
-  <img src="./perso.gif" alt="FLAZI / developer mission control — Learning things by building things" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&size=42&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Hi+there,+I'm+flazi;Welcome+to+my+creative+space!;A+curious+developer+exploring+code." alt="Typing SVG" />
 </p>
 
 
